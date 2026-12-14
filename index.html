@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaibhav Pandey — AI Engineer</title>
+  <meta name="description" content="Portfolio of Vaibhav Pandey, AI Engineer. Main projects: Marketing Automation and MathMentor.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Vaibhav Pandey</a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="https://github.com/b3yotch" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <img class="avatar" src="https://github.com/b3yotch.png?size=160" alt="Vaibhav Pandey" width="80" height="80">
+      <h1>Vaibhav Pandey</h1>
+      <p class="role">AI Engineer · Sveltetech Technologies · Gurugram</p>
+      <p class="intro">
+        I build LLM systems — fine-tuning and optimization, RAG, and multi-agent
+        pipelines with guardrails and evaluation.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">See my main projects</a>
+        <a class="btn btn-outline" href="https://github.com/b3yotch?tab=repositories" target="_blank" rel="noopener">See all my work on GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- Main projects only -->
+    <section id="projects">
+      <h2>Main Projects</h2>
+      <p class="section-sub">The two projects I mainly showcase. Everything else lives on my GitHub.</p>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Marketing Automation</h3>
+          <p>
+            An AI product-creative generation workflow for ecommerce brands. Give it a
+            product page URL and a multi-agent LangGraph pipeline produces creative
+            direction, ad images, and videos — with safety guardrails and a
+            human review step before video generation.
+          </p>
+          <ol class="pipeline">
+            <li>Product research (scrape + extract)</li>
+            <li>Guardrails (page validity + Llama Guard)</li>
+            <li>Creative strategy &amp; prompt generation</li>
+            <li>Image generation → selection (critic) → video generation</li>
+          </ol>
+          <p class="tags">LangGraph · ComfyUI · Ollama (Qwen) · Groq · Tavily · Langfuse · Playwright</p>
+          <a class="btn" href="https://github.com/b3yotch/Marketing-Automation" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+
+        <article class="card">
+          <h3>MathMentor</h3>
+          <p>
+            An AI-powered JEE mathematics tutor with step-by-step reasoning and
+            verification. Students can ask by text, image (OCR), or voice (ASR);
+            a multi-agent system solves the problem, checks the answer, and
+            explains it — learning from user feedback over time.
+          </p>
+          <ul class="pipeline">
+            <li>Multi-agent flow: Parser → Router → Solver → Verifier → Explainer</li>
+            <li>RAG with FAISS over algebra, calculus, probability &amp; linear algebra</li>
+            <li>Human-in-the-loop review for low-confidence OCR / voice input</li>
+          </ul>
+          <p class="tags">FastAPI · React · FAISS · Groq · Whisper · Tesseract · Docker</p>
+          <a class="btn" href="https://github.com/b3yotch/Math-Mentor" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>AI Engineer — Sveltetech Technologies</h3>
+          <span class="date">Aug 2026 – Present</span>
+        </div>
+        <ul>
+          <li>Built an end-to-end LLM optimization pipeline around Qwen3-8B on a 24&nbsp;GB GPU: LoRA fine-tuning, BF16 merging, GPTQ W8A16 quantization and benchmarking — model size reduced from 16.4&nbsp;GB to 9.2&nbsp;GB, throughput improved from 104 to 163 tok/s, with near-identical perplexity and benchmark quality.</li>
+          <li>Architected an AI-powered cybersecurity assessment agent: a modular, MCP-based platform with an LLM orchestration layer, governed tool-execution gateway, vulnerability knowledge base, and automated reporting for scoped, authorized web application testing.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Research Associate – AI — Keywords Studios Ltd.</h3>
+          <span class="date">Aug 2025 – Jul 2026</span>
+        </div>
+        <ul>
+          <li>LoRA fine-tuning of internal LLM variants: reduced hallucinations by 25–35% and improved task accuracy by 30%, validated on internal pre/post evaluation sets.</li>
+          <li>Built guardrails, few-shot templates, multi-step reasoning prompts, and evaluation suites for stable, consistent behaviour across multi-turn ordering, booking, and search workflows.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>AI Engineer Intern (Remote) — Limora.ai</h3>
+          <span class="date">Feb 2025 – Jul 2025</span>
+        </div>
+        <ul>
+          <li>Developed a legal RAG system using Gemini Pro, GPT-4, and FAISS across 1500K+ court judgments (1950–2025); piloted with legal professionals to validate retrieval accuracy and reduce case research time.</li>
+          <li>Architected cloud-native document processing on Google Cloud Functions and Vertex AI; step-back prompting and inference scaling improved reasoning reliability and output accuracy by 18%.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Other work -->
+    <section class="more-work">
+      <h2>Want to see my other work?</h2>
+      <p>These are my two main projects. I have many more — experiments, ML/data projects, and tools — on my GitHub profile.</p>
+      <a class="btn" href="https://github.com/b3yotch?tab=repositories" target="_blank" rel="noopener">Browse all repositories ↗</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Vaibhav Pandey · <a href="https://github.com/b3yotch" target="_blank" rel="noopener">github.com/b3yotch</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
